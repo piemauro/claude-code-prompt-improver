@@ -1,5 +1,7 @@
 # Claude Code Prompt Improver
 
+> **Atribuição / Attribution:** Este é um mirror do excelente trabalho de **John Reilly Pospos** ([@severity1](https://github.com/severity1)). Projeto original: [severity1/claude-code-prompt-improver](https://github.com/severity1/claude-code-prompt-improver), licenciado sob MIT. Todo o crédito autoral é dele — este repositório apenas o mantém disponível na conta [@piemauro](https://github.com/piemauro). A LICENSE original e o histórico de commits do autor foram preservados integralmente.
+
 Intelligent prompt optimization for Claude Code. It injects the right context at the right moment - at prompt submit, tool use, and subagent start - so Claude has what it needs before it acts. The goal is a better first output, so you spend fewer turns correcting it.
 
 Prompt improvement here means improving the whole path from your prompt to Claude's output, not just rewriting the words you typed. Clarifying a vague prompt is one way to do that. Supplying a constraint you would otherwise have had to add by hand after a bad first attempt is another. Both land the output sooner.
